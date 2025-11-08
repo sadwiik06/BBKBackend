@@ -7,7 +7,7 @@
     RUN apt-get update && apt-get install -y git
     
     # Clone your backend repo
-    RUN git clone  .
+    RUN git clone  https://github.com/sadwiik06/BBKBackend.git .
 
     RUN mvn clean package -DskipTests
 
